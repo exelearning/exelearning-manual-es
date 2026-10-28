@@ -16,31 +16,11 @@ de los recursos. Lo elabora **Cedec** (INTEF) y está escrito con el propio eXeL
 
 [![Manual de eXeLearning](.github/screenshot.jpg)](https://exelearning.github.io/exelearning-manual-es/)
 
-## Revisión para 4.0.6
+## Referencia definitiva de 4.0.6
 
-Esta copia incorpora funciones y correcciones ya integradas después de 4.0.5. A fecha de
-21/10/2026, el [registro oficial](https://github.com/exelearning/exelearning/blob/319b5d2b55ce38844b40cac2f937b37811c78efd/public/CHANGELOG.md)
-marca 4.0.6 como **sin publicar**. Se revisaron los 35 PR de la
-[comparación con 4.0.5](https://github.com/exelearning/exelearning/compare/v4.0.5...319b5d2b55ce38844b40cac2f937b37811c78efd).
-
-Se incorporan calificación y mínimos de aprobación (#2507), consulta pública (#1425),
-colaboración (#2433, #2434), exportación editable (#2417), avisos de archivos faltantes (#2403),
-vista previa (#2430, #2491), fórmulas (#2441), lightbox (#2512), juegos (#2492), fuentes
-tipográficas (#2486), recursos en subcarpetas (#2480) y descarga .elpx (#2506, #2489).
-Se excluyen cambios de dependencias, CI, pruebas y documentación técnica, y correcciones
-internas sin instrucciones nuevas para el usuario.
-
-La revisión del 21/10/2026 añade los cambios de uso de los 40 PR integrados desde la
-revisión anterior: impresión de ejercicios y fichas y PDF en escritorio (#2539), idiomas
-del corrector (#2265), enlaces temporalmente no disponibles (#2503), estilos Cedec,
-eTwinning e INTEF (#2578), avisos al cerrar sin cambios (#2541), vista previa (#2509),
-funcionamiento de juegos (#2555), cierre de sesión desde Acceso denegado (#2582) y
-reapertura del proyecto desde Moodle (#2550). La fecha es el corte de revisión de los PR,
-no una fecha de lanzamiento de 4.0.6.
-
-Las capturas existentes conservan sus créditos y muestran 4.0.5; los textos aclaran los
-cambios de interfaz y los nombres nuevos que aún pueden aparecer en inglés. La imagen del
-exportador permanece fijada en 4.0.5 hasta que exista una imagen publicada de 4.0.6.
+La versión de referencia es el [ELPX definitivo aportado el 28/10/2026](referencias/manual-de-exelearning_406.elpx).
+Se conserva el archivo original sin modificaciones. Su huella está en [SHA256SUMS](referencias/SHA256SUMS).
+Las fuentes `content.xml`, `content/resources/` y `screenshot.png` se han actualizado desde ese archivo.
 
 ## Descargas
 
