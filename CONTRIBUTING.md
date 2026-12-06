@@ -1,5 +1,14 @@
 # Cómo contribuir
 
+## Contribuciones externas
+
+Las contribuciones externas son bienvenidas. Solo se pueden presentar pull requests sin aprobación previa para corregir errores en contenidos existentes (erratas, enlaces rotos, capturas desactualizadas) o resolver issues etiquetados como `good first issue`, respetando su alcance.
+
+Los nuevos contenidos, secciones y cambios de alcance significativo deben proponerse mediante un issue, discutirse con el equipo mantenedor y contar con su aprobación explícita antes de comenzar la implementación. Un issue abierto no implica aprobación.
+
+Los pull requests deben limitarse al alcance acordado y evitar cambios no relacionados. El equipo mantenedor podrá cerrar pull requests que no cumplan esta política sin una revisión técnica detallada. La aprobación de una propuesta no garantiza que se incorpore su implementación. Siguen vigentes los requisitos de contribución, pruebas y seguridad del proyecto.
+
+
 Gracias por ayudar a mejorar el Manual de eXeLearning. Todas las aportaciones se publican con
 la licencia del manual, [CC BY-SA 4.0](LICENSE).
 
