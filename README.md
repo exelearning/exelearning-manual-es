@@ -1,12 +1,12 @@
 # Manual de eXeLearning en español
 
-[![eXeLearning 4.0.5](https://img.shields.io/badge/eXeLearning-4.0.5-26ddc7?labelColor=1f2937)](https://exelearning.net)
+[![eXeLearning 4.0.6 en preparación](https://img.shields.io/badge/eXeLearning-4.0.6%20en%20preparación-26ddc7?labelColor=1f2937)](https://exelearning.net)
 [![GitHub Pages](https://github.com/exelearning/exelearning-manual-es/actions/workflows/exelearning-pages.yml/badge.svg)](https://github.com/exelearning/exelearning-manual-es/actions/workflows/exelearning-pages.yml)
 [![Edit in eXeLearning](https://img.shields.io/badge/Edit%20in-eXeLearning-26ddc7?labelColor=1f2937)](https://github.exelearning.dev/?repo=exelearning/exelearning-manual-es)
 [![Licencia: CC BY-SA 4.0](https://img.shields.io/badge/licencia-CC%20BY--SA%204.0-lightgrey?labelColor=1f2937)](LICENSE)
 
 Manual de uso de [eXeLearning](https://exelearning.net), la herramienta libre y de código
-abierto para crear recursos educativos digitales. Documenta **eXeLearning 4.0.5**: qué es,
+abierto para crear recursos educativos digitales. Documenta **eXeLearning 4.0.6 (en preparación)**: qué es,
 cómo se instala, el entorno de trabajo, cada iDevice con su ejemplo y la descarga y publicación
 de los recursos. Lo elabora **Cedec** (INTEF) y está escrito con el propio eXeLearning.
 
@@ -15,6 +15,12 @@ de los recursos. Lo elabora **Cedec** (INTEF) y está escrito con el propio eXeL
 | Versión web, siempre al día con `main` | Edición en el navegador y guardado en GitHub | Último `.elpx` publicado, para abrirlo en eXeLearning |
 
 [![Manual de eXeLearning](.github/screenshot.jpg)](https://exelearning.github.io/exelearning-manual-es/)
+
+## Referencia definitiva de 4.0.6
+
+La versión de referencia es el [ELPX definitivo aportado el 28/10/2026](referencias/manual-de-exelearning_406.elpx).
+Se conserva el archivo original sin modificaciones. Su huella está en [SHA256SUMS](referencias/SHA256SUMS).
+Las fuentes `content.xml`, `content/resources/` y `screenshot.png` se han actualizado desde ese archivo.
 
 ## Descargas
 
